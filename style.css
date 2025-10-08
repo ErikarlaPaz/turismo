@@ -31,8 +31,12 @@ h3 {
   background-color: #d9d9d9;
 }
 
-.alinhamento, footer {
+.alinhamento {
     text-align: center;
+}
+
+li::marker {
+    color: black
 }
 
 .cor-hist {
@@ -53,4 +57,13 @@ h3 {
 .cor-orc {
     font-weight: bold;
     color: #E95E10;
+}
+
+footer {
+    text-align: center;
+    font-family: "Alice", serif;
+}
+
+footer img {
+    vertical-align: middle;
 }
